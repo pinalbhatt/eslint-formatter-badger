@@ -56,7 +56,7 @@
     "badge-up": "^3.0.0",
     "command-line-basics": "^0.8.0",
     "es6-template-strings": "^2.0.1",
-    "eslint": "^6.8.0"
+    "eslint": "^9.26.0"
   },
   "devDependencies": {
     "@fintechstudios/eslint-plugin-chai-as-promised": "^3.0.2",
